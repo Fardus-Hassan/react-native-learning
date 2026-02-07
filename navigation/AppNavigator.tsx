@@ -17,7 +17,7 @@ export function AppNavigator() {
         headerTintColor: "#1e293b",
         headerTitleStyle: { fontWeight: "700", fontSize: 18 },
         headerShadowVisible: false,
-        contentStyle: { backgroundColor: "#f8fafc" },
+        contentStyle: { backgroundColor: "#f8fafc", paddingTop: 12 },
       }}
     >
       <Stack.Screen
